@@ -13,11 +13,11 @@ MonoBehaviour:
   m_Name: Inactivo
   m_EditorClassIdentifier: Assembly-CSharp::Actividad2.StateMachine.State
   state_actions:
-  - {fileID: 11400000, guid: a356711fdb2ea2d4299b6d20b12cbb4e, type: 2}
+  - {fileID: 11400000, guid: 926a69e7d28b20a4c8d00604523539ee, type: 2}
   exit_actions:
-  - {fileID: 11400000, guid: b0e30f45d703c3d4b95f092435216d26, type: 2}
+  - {fileID: 11400000, guid: c3a127cc478948840a932b9fa18f5208, type: 2}
   entry_actions:
-  - {fileID: 11400000, guid: e1363cef1c55dc74195fb3027a698500, type: 2}
+  - {fileID: 11400000, guid: fc92ba5b159dada4998c8141df9595c7, type: 2}
   parent_state: {fileID: 0}
   transitions:
   - {fileID: 11400000, guid: af6049caf820d0340beba8ee5e1c0557, type: 2}

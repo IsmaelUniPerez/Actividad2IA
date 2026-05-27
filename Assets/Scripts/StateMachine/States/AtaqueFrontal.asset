@@ -12,8 +12,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5df95ae9b9698d0478dd9f9b491566fd, type: 3}
   m_Name: AtaqueFrontal
   m_EditorClassIdentifier: Assembly-CSharp::Actividad2.StateMachine.State
-  state_actions: []
+  state_actions:
+  - {fileID: 11400000, guid: 72d527bb3244703449ff3bdecc8b022e, type: 2}
   exit_actions: []
   entry_actions: []
   parent_state: {fileID: 11400000, guid: 43de3dfad225df94da114a92c77e482c, type: 2}
-  transitions: []
+  transitions:
+  - {fileID: 11400000, guid: 52f4c4566244153488ade2afce2a7e48, type: 2}

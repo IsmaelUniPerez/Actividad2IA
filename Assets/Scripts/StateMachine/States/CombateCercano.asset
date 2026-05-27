@@ -18,4 +18,9 @@ MonoBehaviour:
   - {fileID: 11400000, guid: a1baf6bc9dbafc447be6898cd0fd6004, type: 2}
   parent_state: {fileID: 0}
   transitions:
+  - {fileID: 11400000, guid: 0b92cfa72a9493746af725f19f6f6926, type: 2}
+  - {fileID: 11400000, guid: 135ad8ff695db4c4da50e972b752cd33, type: 2}
+  - {fileID: 11400000, guid: b8948009ca153244bb64b2b3cce8439b, type: 2}
   - {fileID: 11400000, guid: a7551a87c5abca5499543f4dae21312a, type: 2}
+  - {fileID: 11400000, guid: e4d13c5264ba300449dcb7183dfe09d5, type: 2}
+  - {fileID: 11400000, guid: 608a0a588ac3bac48b9684317efc9580, type: 2}

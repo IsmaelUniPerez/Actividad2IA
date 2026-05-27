@@ -19,4 +19,5 @@ MonoBehaviour:
   entry_actions:
   - {fileID: 11400000, guid: 8f2d09b76ece96c40933c49a3b7c502c, type: 2}
   parent_state: {fileID: 0}
-  transitions: []
+  transitions:
+  - {fileID: 11400000, guid: 93b7031b1db8c8c419d1af5ccdec7d25, type: 2}

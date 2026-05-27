@@ -12,9 +12,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5df95ae9b9698d0478dd9f9b491566fd, type: 3}
   m_Name: DefensaADistancia
   m_EditorClassIdentifier: Assembly-CSharp::Actividad2.StateMachine.State
-  state_actions: []
-  exit_actions: []
+  state_actions:
+  - {fileID: 11400000, guid: 9233f57693d2b4744b3a58539564a9c1, type: 2}
+  exit_actions:
+  - {fileID: 11400000, guid: 4e513dd610884fe4da0d27f220bf287f, type: 2}
   entry_actions:
-  - {fileID: 11400000, guid: a1baf6bc9dbafc447be6898cd0fd6004, type: 2}
+  - {fileID: 11400000, guid: b5e5b3006e40acd46ab79a8998eef648, type: 2}
   parent_state: {fileID: 0}
-  transitions: []
+  transitions:
+  - {fileID: 11400000, guid: cefad4e78ebf34441aea8bad48dfe7be, type: 2}
+  - {fileID: 11400000, guid: 63e9a17089c38524b854861f33e53d22, type: 2}

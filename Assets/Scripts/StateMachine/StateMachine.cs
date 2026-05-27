@@ -1,4 +1,5 @@
 using System.Collections.Generic;
+using System.ComponentModel;
 using UnityEngine;
 
 namespace Actividad2.StateMachine
@@ -6,7 +7,7 @@ namespace Actividad2.StateMachine
     public class StateMachine : MonoBehaviour
     {
         public State initial_state; //El estado por defecto, lo necesitamos para arrancar
-        private State actual_state;//Aquí lo importante, el estado actual, que es el que se va a evaluar cada frame para ejecutar sus acciones
+        [SerializeField]private State actual_state;//Aquí lo importante, el estado actual, que es el que se va a evaluar cada frame para ejecutar sus acciones
         private Transition triggered;
         public void Awake()
         {

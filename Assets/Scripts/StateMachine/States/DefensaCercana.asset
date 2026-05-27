@@ -12,8 +12,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5df95ae9b9698d0478dd9f9b491566fd, type: 3}
   m_Name: DefensaCercana
   m_EditorClassIdentifier: Assembly-CSharp::Actividad2.StateMachine.State
-  state_actions: []
-  exit_actions: []
-  entry_actions: []
+  state_actions:
+  - {fileID: 11400000, guid: 9233f57693d2b4744b3a58539564a9c1, type: 2}
+  exit_actions:
+  - {fileID: 11400000, guid: b21262b6cd8a2ae4abea25175dba2908, type: 2}
+  entry_actions:
+  - {fileID: 11400000, guid: 7bec0462f218bd843ba0110e7160fbdb, type: 2}
   parent_state: {fileID: 0}
-  transitions: []
+  transitions:
+  - {fileID: 11400000, guid: f919f041cc06d1748b950d961873319a, type: 2}
+  - {fileID: 11400000, guid: a20302c68f6f16e4bbe7c81af74d27ac, type: 2}

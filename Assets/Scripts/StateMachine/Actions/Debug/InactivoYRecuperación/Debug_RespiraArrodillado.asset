@@ -12,4 +12,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 010e61743e9f11e48aafe4709e92fba9, type: 3}
   m_Name: Debug_RespiraArrodillado
   m_EditorClassIdentifier: Assembly-CSharp::EscribirTextoEnConsola
-  texto: Se Tumba
+  texto: RespiraArrodillado

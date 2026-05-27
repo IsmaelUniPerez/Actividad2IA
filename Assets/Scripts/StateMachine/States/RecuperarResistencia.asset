@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5df95ae9b9698d0478dd9f9b491566fd, type: 3}
+  m_Name: RecuperarResistencia
+  m_EditorClassIdentifier: Assembly-CSharp::Actividad2.StateMachine.State
+  state_actions:
+  - {fileID: 11400000, guid: 10c4c0e035ac39d45a6ff1199a8c1466, type: 2}
+  exit_actions:
+  - {fileID: 11400000, guid: c3a127cc478948840a932b9fa18f5208, type: 2}
+  entry_actions:
+  - {fileID: 11400000, guid: fc92ba5b159dada4998c8141df9595c7, type: 2}
+  parent_state: {fileID: 0}
+  transitions:
+  - {fileID: 11400000, guid: e9043352a7a5c52409968dced548cb42, type: 2}
+  - {fileID: 11400000, guid: a59d81ddfebf72c45ba09f74991a2028, type: 2}
+  - {fileID: 11400000, guid: 6a663d5fad60b4d46ab6f8c5cc1f5f76, type: 2}
+  - {fileID: 11400000, guid: 3abf11a2b4735d54caf2b8b0da172c53, type: 2}

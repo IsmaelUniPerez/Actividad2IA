@@ -12,9 +12,14 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5df95ae9b9698d0478dd9f9b491566fd, type: 3}
   m_Name: CombateADistancia
   m_EditorClassIdentifier: Assembly-CSharp::Actividad2.StateMachine.State
-  state_actions:
-  - {fileID: 11400000, guid: f28303f9bda89734e9a0b1055b6b9ccc, type: 2}
+  state_actions: []
   exit_actions: []
-  entry_actions: []
+  entry_actions:
+  - {fileID: 11400000, guid: a1baf6bc9dbafc447be6898cd0fd6004, type: 2}
   parent_state: {fileID: 0}
-  transitions: []
+  transitions:
+  - {fileID: 11400000, guid: 22ca24d717def8e43af7ffa0e7e78efa, type: 2}
+  - {fileID: 11400000, guid: 55d2ab19005b71c45982dead8930a10b, type: 2}
+  - {fileID: 11400000, guid: ad321f4cb03b313409abd464a02ab316, type: 2}
+  - {fileID: 11400000, guid: bd70eb3b1f2a3b249a606bea392320b1, type: 2}
+  - {fileID: 11400000, guid: 42237be57bb3c1c428cd7b2de66fe9a1, type: 2}

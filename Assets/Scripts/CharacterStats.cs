@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using UnityEngine;
 public class CharacterStats : MonoBehaviour
 {
@@ -10,4 +11,5 @@ public class CharacterStats : MonoBehaviour
     public bool underAttack = false;
     [Header("Temporizadores IA")]
     public float ActionCooldown = 0f;
+    public Dictionary<string, float> timers = new Dictionary<string, float>();
 }

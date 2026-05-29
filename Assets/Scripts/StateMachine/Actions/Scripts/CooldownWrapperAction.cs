@@ -7,7 +7,7 @@ using Actividad2.StateMachine;
 public class CooldownWrapperAction : StateAction
 {
     [Tooltip("El objetivo que ejecuta esta acción (ej. 'Boss')")]
-    public string nombreObjetivo = "Boss";
+    public string nombreObjetivo;
     [Tooltip("Tiempo en segundos de espera entre ejecuciones")]
     public float tiempoCooldown = 1f;
     [Tooltip("Lista de acciones que se ejecutarán de golpe cuando el cooldown lo permita")]

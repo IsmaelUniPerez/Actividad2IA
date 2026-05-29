@@ -12,6 +12,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8306bf5f542134a4197a6960d7babb1d, type: 3}
   m_Name: CombateCercano_AtaqueFrontal
   m_EditorClassIdentifier: Assembly-CSharp::Actividad2.StateMachine.Transition
-  actions: []
+  actions:
+  - {fileID: 11400000, guid: 349dfc8363fc67b43a0af7630ffb3d85, type: 2}
+  - {fileID: 11400000, guid: 4c0c3c1eea59fe140b06ef95d566a84c, type: 2}
+  - {fileID: 11400000, guid: 5f897a7ba56caf5439d0e40392b199a9, type: 2}
   targetState: {fileID: 11400000, guid: 51dae40a4b82b1943822044c19660382, type: 2}
   condition: {fileID: 11400000, guid: c8c9822bfcb920c4190947d558f0aa29, type: 2}

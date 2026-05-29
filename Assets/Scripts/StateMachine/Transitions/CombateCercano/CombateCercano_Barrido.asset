@@ -12,6 +12,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8306bf5f542134a4197a6960d7babb1d, type: 3}
   m_Name: CombateCercano_Barrido
   m_EditorClassIdentifier: Assembly-CSharp::Actividad2.StateMachine.Transition
-  actions: []
+  actions:
+  - {fileID: 11400000, guid: 349dfc8363fc67b43a0af7630ffb3d85, type: 2}
+  - {fileID: 11400000, guid: 6417013987dd328478247f787c57d6dc, type: 2}
+  - {fileID: 11400000, guid: 5f897a7ba56caf5439d0e40392b199a9, type: 2}
   targetState: {fileID: 11400000, guid: ed9cb8ce574a3e94c87d5ac4acbd443c, type: 2}
   condition: {fileID: 11400000, guid: fa269d8fb42f6af44b58dab4df9ef050, type: 2}

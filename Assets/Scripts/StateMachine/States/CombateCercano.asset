@@ -14,10 +14,16 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Actividad2.StateMachine.State
   state_actions:
   - {fileID: 11400000, guid: 31ed5c7eacae71449b33a3e9982db3bd, type: 2}
-  exit_actions: []
+  - {fileID: 11400000, guid: 7ea7391a12a116f4cb858209b6b116fe, type: 2}
+  - {fileID: 11400000, guid: 2a2a52618cdd36a44849f6c4133e26e5, type: 2}
+  exit_actions:
+  - {fileID: 11400000, guid: c5cb3370e43e2a84691713648fe20a16, type: 2}
+  - {fileID: 11400000, guid: 5f897a7ba56caf5439d0e40392b199a9, type: 2}
   entry_actions:
   - {fileID: 11400000, guid: a1baf6bc9dbafc447be6898cd0fd6004, type: 2}
   - {fileID: 11400000, guid: 2234a4956f6b62344ab811e2b831754d, type: 2}
+  - {fileID: 11400000, guid: c5cb3370e43e2a84691713648fe20a16, type: 2}
+  - {fileID: 11400000, guid: 5f897a7ba56caf5439d0e40392b199a9, type: 2}
   parent_state: {fileID: 0}
   transitions:
   - {fileID: 11400000, guid: 0b92cfa72a9493746af725f19f6f6926, type: 2}

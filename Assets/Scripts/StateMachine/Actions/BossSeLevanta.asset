@@ -13,4 +13,4 @@ MonoBehaviour:
   m_Name: BossSeLevanta
   m_EditorClassIdentifier: Assembly-CSharp::LayDownAction
   targetName: Boss
-  targetRotation: {x: -90, y: 0, z: 0}
+  targetRotation: {x: 0, y: 0, z: 0}

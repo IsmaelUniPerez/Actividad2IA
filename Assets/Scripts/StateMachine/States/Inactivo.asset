@@ -14,9 +14,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Actividad2.StateMachine.State
   state_actions:
   - {fileID: 11400000, guid: 926a69e7d28b20a4c8d00604523539ee, type: 2}
-  - {fileID: 11400000, guid: c279da6afb5e8e9469ab3eb3d9fa4eee, type: 2}
+  - {fileID: 11400000, guid: f14a4c7e3a9c1194eab937d42be4574a, type: 2}
   exit_actions:
   - {fileID: 11400000, guid: c3a127cc478948840a932b9fa18f5208, type: 2}
+  - {fileID: 11400000, guid: cca3e7212189c974d8a88649f88efc5c, type: 2}
   entry_actions:
   - {fileID: 11400000, guid: fc92ba5b159dada4998c8141df9595c7, type: 2}
   - {fileID: 11400000, guid: a83432be3924f24429f1440bf68aa610, type: 2}

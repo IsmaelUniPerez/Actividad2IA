@@ -8,7 +8,7 @@ public class SpawnAction : StateAction
     public GameObject prefab;
 
     [Tooltip("El objeto del que saldrá (ej. 'Boss' o 'PuntoSpawn')")]
-    public string targetName;
+    public string spawnTargetName;
 
     public override void Execute()
     {
@@ -18,7 +18,7 @@ public class SpawnAction : StateAction
     // Lo hacemos 'protected' para que la clase hija pueda usar este mismo código
     protected GameObject Spawn()
     {
-        GameObject origen = GameObject.Find(targetName);
+        GameObject origen = GameObject.Find(spawnTargetName);
         if (origen != null && prefab != null)
         {
             // Instantiate crea el objeto en la posición del origen más el offset

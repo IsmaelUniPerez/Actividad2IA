@@ -8,4 +8,6 @@ public class CharacterStats : MonoBehaviour
     public bool isAttacking = false;
     public bool readyToAttack = true;
     public bool underAttack = false;
+    [Header("Temporizadores IA")]
+    public float ActionCooldown = 0f;
 }

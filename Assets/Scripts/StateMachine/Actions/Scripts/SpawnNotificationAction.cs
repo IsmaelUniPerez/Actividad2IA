@@ -2,7 +2,7 @@ using UnityEngine;
 using Actividad2.StateMachine;
 
 [CreateAssetMenu(fileName = "SpawnProjectileAction", menuName = "StateMachine/Acciones/SpawnProjectileAction")]
-public class SpawnProjectileAction : SpawnAction
+public class SpawnNotificationAction : SpawnAction
 {
     [Tooltip("Dirección hacia la que se moverá (Ej. X=1, Y=1 es diagonal hacia arriba a la derecha)")]
     public Vector3 movementDirection = new Vector3(1f, 1f, 0f);

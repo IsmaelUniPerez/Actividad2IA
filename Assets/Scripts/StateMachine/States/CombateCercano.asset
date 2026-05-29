@@ -12,7 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5df95ae9b9698d0478dd9f9b491566fd, type: 3}
   m_Name: CombateCercano
   m_EditorClassIdentifier: Assembly-CSharp::Actividad2.StateMachine.State
-  state_actions: []
+  state_actions:
+  - {fileID: 11400000, guid: 31ed5c7eacae71449b33a3e9982db3bd, type: 2}
   exit_actions: []
   entry_actions:
   - {fileID: 11400000, guid: a1baf6bc9dbafc447be6898cd0fd6004, type: 2}

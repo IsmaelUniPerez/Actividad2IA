@@ -66,4 +66,24 @@ public class BossCombat : MonoBehaviour
         if (sweepingAttack) sweepingAttack.SetActive(false);
         if (thrustingAttack) thrustingAttack.SetActive(false);
     }
+
+    private void OnTriggerEnter(Collider other)
+    {
+        if (other.CompareTag("PlayerMelee"))
+        {
+            TakeDamageOrDrainStamina(20f);
+        }
+
+        if (other.CompareTag("PlayerProjectile"))
+        {
+            TakeDamageOrDrainStamina(15f);
+            Destroy(other.gameObject);
+        }
+    }
+
+    private void TakeDamageOrDrainStamina(float cost)
+    {
+        bossScriptHub.stats.actualStamina -= cost;
+        bossScriptHub.stats.actualStamina = Mathf.Max(bossScriptHub.stats.actualStamina, 0f);
+    }
 }

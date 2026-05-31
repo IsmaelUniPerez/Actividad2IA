@@ -11,6 +11,9 @@ public class BossDecisionEngine : MonoBehaviour
         bossScriptHub = GetComponent<BossScriptHub>();
 
         treeRoot = new Selector(
+                new Sequence(new ConditionCheckStamina(bossScriptHub),
+                new ActionRegenerateStamina(bossScriptHub)
+                ),
                 new Sequence(
                     new ConditionPlayerInArea(bossScriptHub),
                     new ActionLookAtPlayer(bossScriptHub),

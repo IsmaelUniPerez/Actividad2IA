@@ -136,7 +136,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: eb88e6265e4e67d4598f7d2ca432390a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BossProjectile
-  speed: 10
+  speed: 20
   lifetime: 3
 --- !u!136 &5929263181420234939
 CapsuleCollider:

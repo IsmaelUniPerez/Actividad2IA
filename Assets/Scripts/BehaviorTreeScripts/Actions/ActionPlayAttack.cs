@@ -1,3 +1,4 @@
+using UnityEngine;
 namespace AI26.BehaviorTree
 {
     public class ActionPlayAttack : ActionTask
@@ -18,6 +19,14 @@ namespace AI26.BehaviorTree
 
             if (attackType == "Sleeping/Inactive")
             {
+                boss.stats.isAttacking = false;
+                boss.stats.readyToAttack = true;
+
+                if (boss.stats.actualStamina < boss.stats.maxStamina)
+                {
+                    boss.stats.actualStamina += boss.stats.staminaRecoveryPerSecond * Time.deltaTime;
+                    boss.stats.actualStamina = Mathf.Min(boss.stats.actualStamina, boss.stats.maxStamina);
+                }
                 return true;
             }
 

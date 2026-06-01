@@ -3,29 +3,41 @@ using UnityEngine.InputSystem;
 
 public class PlayerMovement : MonoBehaviour
 {
+    [Header("Referencias")]
     [SerializeField] private Camera mainCamera;
     [SerializeField] private GameObject thrustVisualHitbox;
     [SerializeField] private GameObject projectilePrefab;
     [SerializeField] private Transform firePoint;
+
+    [Header("Estadísticas")]
     public float velocidad = 6f;
+
+    [Header("Cooldowns (Segundos)")]
+    public float thrustCooldown = 0.5f; 
+    public float rangedCooldown = 0.8f; 
+    private float nextThrustTime = 0f;
+    private float nextRangedTime = 0f;
 
     private void Start()
     {
-        thrustVisualHitbox.SetActive(false);
+        if (thrustVisualHitbox != null)
+        {
+            thrustVisualHitbox.SetActive(false);
+        }
     }
 
     private void Update()
     {
         HandleRotation();
-
-        if (Mouse.current.leftButton.isPressed)
+        if (Mouse.current.leftButton.isPressed && Time.time >= nextThrustTime)
         {
             ExecuteThrustAttack();
+            nextThrustTime = Time.time + thrustCooldown;
         }
-
-        if (Mouse.current.rightButton.isPressed)
+        if (Mouse.current.rightButton.isPressed && Time.time >= nextRangedTime)
         {
             ExecuteRangedAttack();
+            nextRangedTime = Time.time + rangedCooldown;
         }
 
         if (Keyboard.current == null) return;
@@ -68,6 +80,7 @@ public class PlayerMovement : MonoBehaviour
             Invoke(nameof(ResetMeleeVisual), 0.3f);
         }
     }
+
     private void ResetMeleeVisual()
     {
         if (thrustVisualHitbox) thrustVisualHitbox.SetActive(false);
@@ -80,7 +93,10 @@ public class PlayerMovement : MonoBehaviour
             GameObject projectileInstance = Instantiate(projectilePrefab, firePoint.position, transform.rotation);
             BossProjectile bulletScript = projectileInstance.GetComponent<BossProjectile>();
 
-            bulletScript.Launch(transform.forward);
+            if (bulletScript != null)
+            {
+                bulletScript.Launch(transform.forward);
+            }
         }
     }
 }

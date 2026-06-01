@@ -14,4 +14,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SpawnAction
   prefab: {fileID: 2284739088694082793, guid: c8cbd4c84fce3fc40853af5d899a22c7, type: 3}
   spawnTargetName: SweepAttackSpawn
-  useOriginalRotation: 0
+  useOriginalRotation: 1

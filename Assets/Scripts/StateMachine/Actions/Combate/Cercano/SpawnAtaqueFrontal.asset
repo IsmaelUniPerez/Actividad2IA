@@ -14,4 +14,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SpawnAction
   prefab: {fileID: 5157831757633947789, guid: 7ee49e6e5376dae4195c982e3bed5413, type: 3}
   spawnTargetName: FrontalAttackSpawn
-  useOriginalRotation: 0
+  useOriginalRotation: 1

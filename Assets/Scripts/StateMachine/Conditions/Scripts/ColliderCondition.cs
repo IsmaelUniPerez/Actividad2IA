@@ -1,29 +1,31 @@
 using Actividad2.StateMachine;
 using UnityEngine;
 
-[CreateAssetMenu(fileName = "CheckCollider", menuName = "StateMachine/Condiciones/Check Collider")]
+[CreateAssetMenu(fileName = "Condition_CheckCollider", menuName = "StateMachine/Condiciones/Check Collider")]
 public class ColliderCondition : Condition
 {
-    [Tooltip("El nombre del GameObject que hace de zona (el que tiene el BoxCollider)")]
+    [Tooltip("El nombre del GameObject que hace de zona (el que tiene el BoxCollider en modo Trigger)")]
     public string zoneName;
 
-    [Tooltip("El nombre del personaje que queremos saber si ha entrado (ej. 'Jugador')")]
-    public string objetiveName;
+    [Tooltip("El nombre del personaje que queremos saber si ha entrado (ej. 'Player')")]
+    public string targetName;
 
     public override bool Checker()
     {
-        GameObject zona = GameObject.Find(zoneName);
-        GameObject objetivo = GameObject.Find(objetiveName);
+        GameObject zone = GameObject.Find(zoneName);
+        GameObject target = GameObject.Find(targetName);
 
-        if (zona != null && objetivo != null)
+        if (zone != null && target != null)
         {
-            Collider colliderZona = zona.GetComponent<Collider>();
-            Collider colliderObjetivo = objetivo.GetComponent<Collider>();
-            if (colliderZona != null && colliderObjetivo != null)
+            Collider zoneCollider = zone.GetComponent<Collider>();
+            Collider targetCollider = target.GetComponent<Collider>();
+
+            if (zoneCollider != null && targetCollider != null)
             {
-                return colliderZona.bounds.Intersects(colliderObjetivo.bounds);
+                return zoneCollider.bounds.Intersects(targetCollider.bounds);
             }
         }
+
         return false;
     }
 }

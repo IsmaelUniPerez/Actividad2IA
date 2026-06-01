@@ -18,6 +18,7 @@ MonoBehaviour:
   exit_actions:
   - {fileID: 11400000, guid: e8a3d6a16ba5b834aa23d3829031d756, type: 2}
   - {fileID: 11400000, guid: 3dffa4479437f0a468ff6251c0f65f8b, type: 2}
+  - {fileID: 11400000, guid: 5992672f7c90ade43a531cddb706a3c7, type: 2}
   entry_actions:
   - {fileID: 11400000, guid: 349dfc8363fc67b43a0af7630ffb3d85, type: 2}
   - {fileID: 11400000, guid: 3dffa4479437f0a468ff6251c0f65f8b, type: 2}

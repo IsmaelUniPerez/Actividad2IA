@@ -12,6 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8306bf5f542134a4197a6960d7babb1d, type: 3}
   m_Name: DefensaCercana_CombateCercano
   m_EditorClassIdentifier: Assembly-CSharp::Actividad2.StateMachine.Transition
-  actions: []
+  actions:
+  - {fileID: 11400000, guid: 5a5831b384951d146be13c530b9ce3ba, type: 2}
   targetState: {fileID: 11400000, guid: 43de3dfad225df94da114a92c77e482c, type: 2}
-  condition: {fileID: 11400000, guid: 43eb079516d9c49428d2e32fcb30e502, type: 2}
+  condition: {fileID: 11400000, guid: f8eea41be9708bb45a5c0ef7dae62fe6, type: 2}

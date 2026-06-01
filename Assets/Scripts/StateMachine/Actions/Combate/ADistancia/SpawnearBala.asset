@@ -9,12 +9,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 1550fdcf58f6dae4ca2b9c23a73a187d, type: 3}
+  m_Script: {fileID: 11500000, guid: 3e402dcbec973bf409a985194ac71e76, type: 3}
   m_Name: SpawnearBala
-  m_EditorClassIdentifier: Assembly-CSharp::SpawnNotificationAction
+  m_EditorClassIdentifier: Assembly-CSharp::SpawnProjectileAction
   prefab: {fileID: 5432241181063812581, guid: 68a22747e1e963a4c83a27f77ddce6dd, type: 3}
-  spawnTargetName: ProjectileSpawn
+  spawnTargetName: BossProjectileSpawn
   useOriginalRotation: 1
-  movementDirection: {x: 0, y: 0, z: -1}
   speed: 10
-  lifeTime: 10
+  lifeTime: 5

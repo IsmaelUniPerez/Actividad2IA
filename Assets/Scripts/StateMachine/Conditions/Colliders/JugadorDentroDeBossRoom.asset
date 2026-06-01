@@ -13,4 +13,4 @@ MonoBehaviour:
   m_Name: JugadorDentroDeBossRoom
   m_EditorClassIdentifier: Assembly-CSharp::CheckColliderCondition
   zoneName: BossRoom
-  objetiveName: Player
+  targetName: Player

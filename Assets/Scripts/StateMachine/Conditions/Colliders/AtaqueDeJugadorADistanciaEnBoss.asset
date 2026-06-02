@@ -9,8 +9,8 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 16916a62ea532a444b89f4e0f567eb3f, type: 3}
-  m_Name: LimpiarTemporizadorAtaqueADistancia
-  m_EditorClassIdentifier: Assembly-CSharp::ClearTimerAction
-  targetName: Boss
-  timerID: DistantAttack
+  m_Script: {fileID: 11500000, guid: b487e277efd66034eb915d4f387166dd, type: 3}
+  m_Name: AtaqueDeJugadorADistanciaEnBoss
+  m_EditorClassIdentifier: Assembly-CSharp::TagColliderCondition
+  zoneName: Boss
+  targetTag: PlayerProjectile

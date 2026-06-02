@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6c0786b56b1868d4286328eb0cd56ea2, type: 3}
+  m_Name: AtaqueDeJugadorCualquiera
+  m_EditorClassIdentifier: Assembly-CSharp::OrCondition
+  conditions:
+  - {fileID: 11400000, guid: b385928b4dce08749952bae72baa97dc, type: 2}
+  - {fileID: 11400000, guid: 06b02d44ca9bfb44ebdfc46fb26792c3, type: 2}

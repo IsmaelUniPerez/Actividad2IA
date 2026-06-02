@@ -12,6 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8306bf5f542134a4197a6960d7babb1d, type: 3}
   m_Name: DefensaADistancia_CombateADistancia
   m_EditorClassIdentifier: Assembly-CSharp::Actividad2.StateMachine.Transition
-  actions: []
-  targetState: {fileID: 11400000, guid: 27ed5a83b127ddf4598b595da77f9138, type: 2}
+  actions:
+  - {fileID: 11400000, guid: aba4236161e333d42a44430d6d16a142, type: 2}
+  targetState: {fileID: 11400000, guid: 54dce941619b9cc438a6be09b2e5d03e, type: 2}
   condition: {fileID: 11400000, guid: 43eb079516d9c49428d2e32fcb30e502, type: 2}

@@ -12,7 +12,7 @@ public class TimerBoolAction : StateAction
 
     [Tooltip("Segundos que van a pasar hasta que se cambie el booleano")]
     public float duration = 0f;
-    public enum StatBool { IsAttacking, ReadyToAttack }
+    public enum StatBool { IsAttacking, ReadyToAttack, UnderAttack }
     [Tooltip("¿Qué variable queremos cambiar cuando el tiempo acabe?")]
     public StatBool boolToChange;
 
@@ -44,6 +44,10 @@ public class TimerBoolAction : StateAction
             else if (boolToChange == StatBool.ReadyToAttack)
             {
                 stats.readyToAttack = targetValue;
+            }
+            else if (boolToChange == StatBool.UnderAttack)
+            {
+                stats.underAttack = targetValue;
             }
 
             Debug.Log($"[{timerID}] Finished. {boolToChange} is now {targetValue}");

@@ -14,13 +14,18 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Actividad2.StateMachine.State
   state_actions:
   - {fileID: 11400000, guid: 9233f57693d2b4744b3a58539564a9c1, type: 2}
+  - {fileID: 11400000, guid: ec0bbd0e572cc344f9a0706436f3ad5f, type: 2}
   exit_actions:
   - {fileID: 11400000, guid: b21262b6cd8a2ae4abea25175dba2908, type: 2}
   - {fileID: 11400000, guid: 065f9843ef4e13b41a62a1875e63b139, type: 2}
+  - {fileID: 11400000, guid: 339e3b658c82e124bb5411cd44b6fcd5, type: 2}
+  - {fileID: 11400000, guid: dc39381471ef6344fb29f9e3bb65f4c6, type: 2}
+  - {fileID: 11400000, guid: 5a5831b384951d146be13c530b9ce3ba, type: 2}
   entry_actions:
   - {fileID: 11400000, guid: 7bec0462f218bd843ba0110e7160fbdb, type: 2}
   - {fileID: 11400000, guid: 71c249e054e501b4097638c3fbbf0494, type: 2}
-  - {fileID: 11400000, guid: 339e3b658c82e124bb5411cd44b6fcd5, type: 2}
+  - {fileID: 11400000, guid: dc39381471ef6344fb29f9e3bb65f4c6, type: 2}
+  - {fileID: 11400000, guid: 51837d6dea0dc5946867e4ef753574fb, type: 2}
   parent_state: {fileID: 0}
   transitions:
   - {fileID: 11400000, guid: f919f041cc06d1748b950d961873319a, type: 2}

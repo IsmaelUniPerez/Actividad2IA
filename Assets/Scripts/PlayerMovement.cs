@@ -17,7 +17,6 @@ public class PlayerMovement : MonoBehaviour
     public float rangedCooldown = 0.8f; 
     private float nextThrustTime = 0f;
     private float nextRangedTime = 0f;
-
     private void Start()
     {
         if (thrustVisualHitbox != null)
@@ -88,15 +87,8 @@ public class PlayerMovement : MonoBehaviour
 
     private void ExecuteRangedAttack()
     {
-        if (projectilePrefab != null && firePoint != null)
-        {
-            GameObject projectileInstance = Instantiate(projectilePrefab, firePoint.position, transform.rotation);
-            BossProjectile bulletScript = projectileInstance.GetComponent<BossProjectile>();
-
-            if (bulletScript != null)
-            {
-                bulletScript.Launch(transform.forward);
-            }
-        }
+        GameObject projectileInstance = Instantiate(projectilePrefab, firePoint.position, transform.rotation);
+        PlayerProjectile bulletScript = projectileInstance.GetComponent<PlayerProjectile>();
+        bulletScript.Launch(transform.forward);
     }
 }

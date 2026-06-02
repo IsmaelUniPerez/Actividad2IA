@@ -9,14 +9,29 @@ public class BossDecisionEngine : MonoBehaviour
     private void Start()
     {
         bossScriptHub = GetComponent<BossScriptHub>();
-
         treeRoot = new Selector(
-                new Sequence(new ConditionCheckStamina(bossScriptHub),
-                new ActionRegenerateStamina(bossScriptHub)
-                ),
-                new Sequence(
-                    new ConditionPlayerInArea(bossScriptHub),
-                    new ActionLookAtPlayer(bossScriptHub),
+            new Sequence(
+                new ConditionPlayerInArea(bossScriptHub),
+                new ActionLookAtPlayer(bossScriptHub),
+
+                new Selector(
+                    new Sequence(
+                        new ConditionCheckStamina(bossScriptHub),
+                        new ActionAlertRest(bossScriptHub)
+                    ),
+                    new DecoratorCheckConfidence(bossScriptHub,
+                        new Selector(
+                            new Sequence(
+                                new ConditionThreatDetected(bossScriptHub, ConditionThreatDetected.ThreatType.Projectile),
+                                new ActionDefend(bossScriptHub, "Shield")
+                            ),
+                            new Sequence(
+                                new ConditionThreatDetected(bossScriptHub, ConditionThreatDetected.ThreatType.Melee),
+                                new ActionDefend(bossScriptHub, "Parry")
+                            ),
+                            new ActionAlertRest(bossScriptHub)
+                        )
+                    ),
                     new Selector(
                         new Sequence(
                             new ConditionCheckDistance(bossScriptHub, ConditionCheckDistance.DistanceMode.CloserThanMelee),
@@ -33,9 +48,10 @@ public class BossDecisionEngine : MonoBehaviour
                             new ActionPlayAttack(bossScriptHub, "Ranged")
                         )
                     )
-                ),
-                new ActionPlayAttack(bossScriptHub, "Sleeping/Inactive")
-            );
+                )
+            ),
+            new ActionDeepSleep(bossScriptHub)
+        );
     }
 
     private void FixedUpdate()

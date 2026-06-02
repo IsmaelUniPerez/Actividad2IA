@@ -1,4 +1,5 @@
 using UnityEngine;
+
 namespace AI26.BehaviorTree
 {
     public class ActionPlayAttack : ActionTask
@@ -12,21 +13,13 @@ namespace AI26.BehaviorTree
 
         public override bool Run()
         {
-            if (!boss.stats.readyToAttack || boss.stats.isAttacking)
+            if (boss.stats.isExhaustedSleeping)
             {
                 return false;
             }
 
-            if (attackType == "Sleeping/Inactive")
+            if (boss.stats.isAttacking || !boss.stats.readyToAttack)
             {
-                boss.stats.isAttacking = false;
-                boss.stats.readyToAttack = true;
-
-                if (boss.stats.actualStamina < boss.stats.maxStamina)
-                {
-                    boss.stats.actualStamina += boss.stats.staminaRecoveryPerSecond * Time.deltaTime;
-                    boss.stats.actualStamina = Mathf.Min(boss.stats.actualStamina, boss.stats.maxStamina);
-                }
                 return true;
             }
 

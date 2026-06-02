@@ -9,6 +9,7 @@ TagManager:
   - Attack
   - PlayerMelee
   - PlayerProjectile
+  - Boss
   layers:
   - Default
   - TransparentFX
